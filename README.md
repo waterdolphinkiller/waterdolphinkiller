@@ -8,6 +8,7 @@ Every tool here started as a bad night: a Shopify export that ate a ZIP code's l
 
 | Tool | What it does | MCP | Try it |
 | :--- | :--- | :-: | :-: |
+| ⭐ [**slimepulse**](https://github.com/waterdolphinkiller/slimepulse) | **Flagship (~2 MB):** Catch AI coding agents lying in real time with a 4-Color Truth Core, 10-check lie detector & `rm -rf` guard. | ✓ | [Demo](https://waterdolphinkiller.github.io/slimepulse/) |
 | [**ai-context-workbench**](https://github.com/waterdolphinkiller/ai-context-workbench) | Turn PDFs, emails, CSVs, and GitHub repos into clean, cited context for any AI. | ✓ | [Demo](https://waterdolphinkiller.github.io/ai-context-workbench/) |
 | [**blendgate**](https://github.com/waterdolphinkiller/blendgate) | Catch broken 3D assets before they reach Unreal, Unity, or Godot. | ✓ | [Demo](https://waterdolphinkiller.github.io/blendgate/) |
 | [**briefgate**](https://github.com/waterdolphinkiller/briefgate) | Check ad creative against CTV, Reels, and TikTok specs before delivery. | ✓ | [Demo](https://waterdolphinkiller.github.io/briefgate/) |
@@ -18,7 +19,6 @@ Every tool here started as a bad night: a Shopify export that ate a ZIP code's l
 | [**livechatlens**](https://github.com/waterdolphinkiller/livechatlens) | Spot hidden AI bots in support chats and save chargeback evidence. |  | [Demo](https://livechatlens.pages.dev/) |
 | [**pawtest**](https://github.com/waterdolphinkiller/pawtest) | Score any page for human UX and AI-agent readiness, free in CI. | ✓ | [Demo](https://waterdolphinkiller.github.io/pawtest/) |
 | [**shelfsignal**](https://github.com/waterdolphinkiller/shelfsignal) | Watch competitor prices and defend your margins, self-hosted. | ✓ | [Demo](https://waterdolphinkiller.github.io/shelfsignal/) |
-| [**slimepulse**](https://github.com/waterdolphinkiller/slimepulse) | A desktop pet that watches your AI agents and blocks rm -rf. | ✓ | [Demo](https://waterdolphinkiller.github.io/slimepulse/) |
 | [**slop-inspector**](https://github.com/waterdolphinkiller/slop-inspector) | Find invisible Unicode and ChatGPT leaks in your content. |  | [Demo](https://waterdolphinkiller.github.io/slop-inspector/) |
 | [**spritevault**](https://github.com/waterdolphinkiller/spritevault) | Slice any sprite sheet into clean transparent PNGs in your browser. |  | [Demo](https://waterdolphinkiller.github.io/spritevault/) |
 | [**sprite-terrain**](https://github.com/waterdolphinkiller/sprite-terrain) | Generate 47-tile autotile terrain for Godot, Tiled, LDtk, and Unity. | ✓ | [Demo](https://waterdolphinkiller.github.io/sprite-terrain/) |
