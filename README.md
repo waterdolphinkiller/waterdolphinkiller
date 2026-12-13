@@ -23,4 +23,30 @@ Every tool here started as a bad night: a Shopify export that ate a ZIP code's l
 | [**spritevault**](https://github.com/waterdolphinkiller/spritevault) | Slice any sprite sheet into clean transparent PNGs in your browser. |  | [Demo](https://waterdolphinkiller.github.io/spritevault/) |
 | [**sprite-terrain**](https://github.com/waterdolphinkiller/sprite-terrain) | Generate 47-tile autotile terrain for Godot, Tiled, LDtk, and Unity. | ✓ | [Demo](https://waterdolphinkiller.github.io/sprite-terrain/) |
 
+### Agent Skills · 5-Step SEO & AI GEO Suite (`$0` API Key)
+
+Zero-dependency Python 3.8+ **Agent Skills** for Claude Code, Cursor, Codex, Gemini CLI, Windsurf, and Antigravity — covering the full static-site & vibe-coding indexing lifecycle via [**seo-geo-skills**](https://github.com/waterdolphinkiller/seo-geo-skills):
+
+```bash
+npx skills add waterdolphinkiller/seo-geo-skills --all -g
+```
+
+<details>
+<summary>Or install via Claude Code Plugin Marketplace</summary>
+
+```text
+/plugin marketplace add waterdolphinkiller/seo-geo-skills
+/plugin install seo-geo-suite@waterdolphinkiller-seo-geo
+```
+
+</details>
+
+| Step | Skill / Repo | What it does | Workbench |
+| :-: | :--- | :--- | :-: |
+| 01 | [**vibe-coding-seo-skill**](https://github.com/waterdolphinkiller/vibe-coding-seo-skill) | Audit & auto-fix 18 SPA/routing SEO traps in Lovable, Bolt.new, v0, Cursor & Vite apps. | [X-Ray Tool](https://waterdolphinkiller.github.io/vibe-coding-seo-skill/) |
+| 02 | [**github-pages-seo-skill**](https://github.com/waterdolphinkiller/github-pages-seo-skill) | Zero-argument 20-point GitHub Pages audit & `--fix` for `.nojekyll`, sitemaps & `/repo/` subpaths. | [CLI Builder](https://waterdolphinkiller.github.io/github-pages-seo-skill/) |
+| 03 | [**json-ld-schema-skill**](https://github.com/waterdolphinkiller/json-ld-schema-skill) | Closed `@graph` JSON-LD generator (`CanonLD v4.1`), canonical integrity checker & 2026 `robots.txt`. | [CanonLD](https://waterdolphinkiller.github.io/json-ld-schema-skill/) |
+| 04 | [**llms-txt-geo-skill**](https://github.com/waterdolphinkiller/llms-txt-geo-skill) | Zero-API-key `llms.txt` v2.1 generator, `.md` companions & 17-check AI crawler GEO auditor. | [GEO Studio](https://waterdolphinkiller.github.io/llms-txt-geo-skill/) |
+| 05 | [**gsc-indexing-fix-skill**](https://github.com/waterdolphinkiller/gsc-indexing-fix-skill) | Zero-OAuth GSC forensics (`Table.csv` triage, Byte-0 BOM) + [GitHub Marketplace Action](https://github.com/marketplace/actions/gsc-indexing-fix-gate) (`@v2`). | [GSC Doctor](https://waterdolphinkiller.github.io/gsc-indexing-fix-skill/) |
+
 **Browse them all:** [waterdolphinkiller.github.io](https://waterdolphinkiller.github.io/) · Free under MIT or Apache-2.0. If one saved you a bad night, a ⭐ helps other people find it.
